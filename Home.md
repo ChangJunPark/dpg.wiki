@@ -1,0 +1,2 @@
+Welcome to the dpg wiki!
+pipeline.py --input /dataset/siliconpark.9f/images --output /dataset/siliconpark.9f/output --sfm-type incremental --geomodel f --run-openmvg --run-openmvs --cmodel 5 --icmodel 5
